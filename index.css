@@ -1,0 +1,35 @@
+/*bramos15@georgefox.edu
+Final Project 
+2017-04-24
+*/
+body {
+    font-family: "SF UI Display", "Georgia", serif;
+    color: #595959
+    background-color: #e6e6ff;/*deleting this ruins my text box alignment, not sure why*/
+	text-align: center;
+	/*background-image: linear-gradient(rgba(255,255,255,0.2),rgba(255,255,255,0.8)), url(https://i1.wp.com/www.mikelavere.com/wp-content/uploads/2015/03/self-improvement-books.jpg?w=1800);*/
+	
+	background-image: url(self-improvement-books.jpg);
+    background-repeat: no-repeat;
+	background-position: center center;
+	background-attachment: fixed;
+	background-size: cover;
+
+}
+
+h1, h2, h3 {
+    font-weight: bold;
+	text-align: center;
+}
+tr a{
+	color: black;
+	font-weight: bold;
+}
+td {
+	color:black;
+	font-weight:bold;
+	text-align: justify;
+	font-size: 100%;
+}
+
+
